@@ -1,0 +1,120 @@
+.virtual-events-section{
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+.virtual-events-section::before{
+    content: "";
+    background-color: var(--bg-white);
+    height: 100%;
+    width: 100%;
+     top: -75px;
+    position: absolute;
+    z-index: -1;
+}
+.virtual-events-section .primary-button{
+    background-color: var(--purple-primary);
+    margin: var(--spacing-md) 0 0 0;
+}
+.virtual-events-section .primary-button:hover{
+    background-color: var(--primary-accent);
+}
+.virtual-events-section .col-left{
+    height: 420px;
+    padding: 0 var(--spacing-sm);
+}
+.lavapay-session-card{
+    width: 450px;
+    height: 420px;
+    box-shadow: var(--standard-box-shadow);
+    border-radius: 20px;
+      overflow: hidden; 
+}
+.lavapay-session-card .card-top{
+    background-color: var(--purple-primary); 
+    width:100%;
+    height: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+   
+}
+ .lavapay-session-card .card-top::before{
+    content: "";
+    width:100%;
+    height: 150%;
+    position: absolute;
+    transform: skewY(-5deg);
+    top: -40%;
+ background: var(--primary-gradient);
+ z-index: 1;   
+ }
+ #sessions-logo{
+    z-index: 2;
+    height: 50px;
+ }
+ 
+ .lavapay-session-card .card-top .avatars{
+   position: absolute;
+/* top: 0; */
+z-index: 3;
+bottom: -55px;
+left: var(--spacing-xl);
+ /* background-color: blueviolet;  */
+
+}
+.lavapay-session-card .card-top .avatars img{
+   height: 60px;
+ }
+.lavapay-session-card .card-top .avatars #stack{
+     position: absolute; 
+    left: 50px;
+ }
+ .lavapay-session-card .card-bottom{
+    width: 100%;
+    height: 50%;
+   padding:  var(--spacing-xl) var(--spacing-lg);
+ }
+.lavapay-session-card .card-bottom .secondary-text{
+  color: var(--text-dark);
+  font-weight: 700;
+  font-size: var(--spacing-md);
+}
+.section-container{
+    width: 100%; 
+    max-width: var(--standard-width);
+}
+@media only screen and (max-width:1100px) {
+  .section-container{
+    padding: 0 var(--spacing-md);
+   }   
+  
+}
+@media only screen and (max-width:820px) {
+  .virtual-events-section .lavapay-session-card{
+    width: 100%;
+    margin-top: 20px;
+  }
+  .virtual-events-section .lavapay-session-card .secondary-text{
+    width: 100%;
+   
+  }
+    .virtual-events-section .lavapay-session-card .card-top,
+    .virtual-events-section .lavapay-session-card .card-bottom{
+      height: 35%;
+    }
+    .virtual-events-section .lavapay-session-card {
+      height: 330px;
+    }
+    .virtual-events-section .lavapay-session-card .card-top::before{
+      top:-30%;
+    }
+    #sessions-logo{
+      height: 30px;
+    }
+    .lavapay-session-card .
+}
+@media only screen and (max-width:550px) {
+    
+}

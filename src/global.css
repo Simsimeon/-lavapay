@@ -1,0 +1,84 @@
+.section-container{
+    width: 100%; 
+    max-width: var(--standard-width);
+}
+
+
+.global-section{
+    width: 100%;
+    display: flex;
+justify-content: center; 
+color: var(--text-light);
+position: relative;
+padding: calc( var(--spacing-xl) * 2) 0 0 0;
+}
+.global-section::before{
+    content: "";
+    width: 100%;
+    height: 900px;
+    position: absolute;
+     background-color: var(--primary-accent); 
+    top: 28px;
+    left: 0;
+    transform: skewY(-10deg);
+    z-index: -1;
+}
+.global-section a{
+    color: var(--blue-primary);
+}
+.global-section a:hover{
+    color: var(--text-light);
+}
+.global-section .card-container{
+    margin:calc( var(--spacing-xl) * 2) 0;
+    display: flex;
+}
+.global-section .card-container .card{
+    width: 25%;
+    padding: 0 var(--spacing-sm) 0 0;
+    margin: 0 var(--spacing-md) 0 0;
+}
+.global-section .card-container .card h3{
+border-left: 2px solid var(--blue-primary);
+padding: 0 0 0 var(--spacing-sm);
+line-height: 32px;
+}
+#globe{
+    width: 600px;
+    opacity: 25%;
+    position: absolute;
+    top: 23%;
+    right: 0;
+}
+@media only screen and (max-width:1100px) {
+  .section-container{
+    padding: 0 var(--spacing-md);
+   }   
+  
+}
+
+@media only screen and (max-width:820px) {
+     .global-section .card-container{
+        flex-wrap: wrap;
+         margin: var(--spacing-xl)  0;
+       
+     }
+     .global-section::before{
+          height: 990px;
+     }
+    .global-section .card-container .card{
+        width: 50%;
+         margin: 0;
+    }
+    
+}
+@media only screen and (max-width:550px) {
+      .global-section .card-container .card{
+        width: 100%;
+         margin: 0;
+    }
+    #globe{
+        opacity: 10%;
+    }
+    
+}

@@ -1,0 +1,50 @@
+.unified-platform-section .primary-button{
+    background-color: var(--purple-primary);
+    margin: var(--spacing-md);
+}
+.unified-platform-section .primary-button:hover{
+background: var(--purple-accent);
+}
+.unified-platform-section {
+     padding: var(--spacing-xl) 0; 
+}
+.unified-platform-section h2{
+    width: 50%;
+    margin-bottom: var(--spacing-md);
+}
+.unified-platform-section{
+     width: 100%;
+    display: flex;
+justify-content: center;
+padding: var(--spacing-xl) 0;
+background-color: var(--bg-light) ;
+}
+.section-container{
+    width: 100%; 
+    max-width: var(--standard-width);
+}
+
+@media only screen and (max-width:1100px) {
+  .section-container{
+    padding: 0 var(--spacing-md);
+   }   
+  
+}
+@media only screen and (max-width:820px) {
+    .unified-platform-section h2{
+        width: 100%;
+    }
+
+}
+@media only screen and (max-width:550px) {
+    .unified-platform-section h2{
+        width: 100%;
+    }
+    .unified-platform-section .primary-button{
+  
+    margin:0;
+}
+.unified-platform-section {
+     padding:  0; 
+}
+}

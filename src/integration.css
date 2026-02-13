@@ -1,0 +1,133 @@
+.integration-section{
+ color: var(--text-light);
+ width: 100%;
+display: flex;
+justify-content: center; 
+position: relative;
+ margin-bottom: 200px; 
+ padding-top: 100px;
+ z-index: 1;
+}
+.integration-section::before{
+    content: "";
+    width: 100%;
+    height: 700px;
+     background-color: var(--primary-accent); 
+    position: absolute;
+    z-index: -1;
+    top: 0;
+     transform: skewY(-10deg); 
+    
+}
+.integration-section::after{
+    content: "";
+    background-color:var(--bg-light);
+    width: 100%;
+    height: 50%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -2;
+    
+}
+.integration-section .card-container{
+    display: flex;
+    margin: var(--spacing-lg) 0;
+}
+
+.integration-section .card-container .card{
+    width: 50%;
+  padding: 0;         
+}
+.integration-section .card-container .card img{
+    width: 40px;
+}
+.integration-section h3{
+    font-size: 20px;
+    color:var(--bg-light);
+}
+.integration-section .primary-button{
+    background-color: var(--blue-primary);
+    color: var(--primary-accent);
+    margin: var(--spacing-md) 0 0 0;
+
+}
+.integration-section .primary-button:hover{
+    background-color: var(--bg-white);
+}
+.integration-section .secondary-button{
+    color: var(--blue-primary);
+}
+#api-code{
+    max-width: 350px;
+    margin: 0 0 var(--spacing-md);
+    border-radius: 20px;
+}
+#terminal-code{
+    max-width: 350px;
+    border-radius: 20px;
+}
+.section-container{
+    width: 100%; 
+    max-width: var(--standard-width);
+}
+@media only screen and (max-width:1100px) {
+  .section-container{
+    padding: 0 var(--spacing-md);
+   }  
+   
+  
+}
+
+@media only screen and (max-width:820px) {
+  .integration-section .col-left{
+    
+     width: 100%;
+  } 
+   
+  .integration-section .card-container .cardz{
+    /* flex-direction: column; */
+     padding-right: 10px; 
+  }
+  
+.integration-section .col-right{
+   display: none;
+}
+}
+@media only screen and (max-width:550px) {
+    .integration-section::before{
+   
+    height: 750px;
+  
+    
+}
+    .two-columns{
+    flex-direction: column;
+   } 
+    .integration-section .card-container {
+    flex-direction: column; 
+
+  }
+  .integration-section .card-container .card{
+    width: 100%;
+  }
+   .two-columns .col-left{
+    width: 100%;
+   }
+   .two-columns .col-right{
+    width: 100%;
+    padding: 0;
+
+   }
+.integration-section{
+     
+ padding-top: 10px;
+ 
+    margin-bottom: 10px; 
+
+ 
+}
+.integration-section .col-right{
+    display: none;
+}
+}
